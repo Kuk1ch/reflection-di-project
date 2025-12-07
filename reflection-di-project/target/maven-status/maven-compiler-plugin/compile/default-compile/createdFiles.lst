@@ -1,0 +1,9 @@
+com\example\injector\Injector.class
+com\example\SomeBean.class
+com\example\interfaces\SomeInterface.class
+com\example\Main.class
+com\example\implementations\SODoer.class
+com\example\interfaces\SomeOtherInterface.class
+com\example\implementations\OtherImpl.class
+com\example\implementations\SomeImpl.class
+com\example\annotation\AutoInjectable.class

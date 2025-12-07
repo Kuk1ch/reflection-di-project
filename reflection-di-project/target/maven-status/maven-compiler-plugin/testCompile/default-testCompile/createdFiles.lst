@@ -1,0 +1,10 @@
+com\example\injector\InjectorTest$1ChildClass.class
+com\example\injector\InjectorTest$1ParentClass.class
+com\example\injector\InjectorTest$1.class
+com\example\injector\InjectorTest.class
+com\example\injector\InjectorTest$1MixedFieldsClass.class
+com\example\injector\InjectorTest$1TestClass.class
+com\example\injector\InjectorTest$1Child.class
+com\example\injector\InjectorTest$1ClassWithFinalField.class
+com\example\injector\InjectorTest$1PlainObject.class
+com\example\injector\InjectorTest$1Parent.class
