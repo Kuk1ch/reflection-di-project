@@ -23,13 +23,14 @@ bean = injector.inject(bean);
 bean.foo(); // Выведет результат
 
 ### Сборка проекта
-```bash
+
 mvn clean compile
 
 ### Запуск тестов
-```bash
+
 mvn clean test
 
 ### Запуск приложения
-```bash
+
 mvn exec:java -Dexec.mainClass="com.example.Main"
+
